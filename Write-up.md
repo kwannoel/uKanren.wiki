@@ -2,7 +2,7 @@
 
 ## Philosophy of miniKanren family of languages
 
-Easy to extend and modify:
+Easy to extend and modify, writing declarative programs.
 
 **TODO** provide examples for the following:
 
