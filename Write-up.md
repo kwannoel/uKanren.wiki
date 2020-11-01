@@ -40,5 +40,7 @@ Demonstrate a BST solver with miniKanren.
 ## Cool things which have been done with miniKanren
 
 - Program synthesis
-  Quines
-  Functions
+
+- Quines
+
+- Functions
